@@ -1,0 +1,42 @@
+{
+  "source": "features.csv",
+  "rows": 15039,
+  "feature_count": 112,
+  "cv": "D1 only; hold out one of 5 flight paths, pooled predictions",
+  "external": "train all D1 and predict D2+D3 normal cases",
+  "model": {
+    "n_estimators": 150,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "min_child_weight": 3,
+    "subsample": 0.85,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 3,
+    "class_balanced_sample_weights": true,
+    "random_seed": 0
+  },
+  "task_classes": {
+    "task1": [
+      "Normal",
+      "Damaged"
+    ],
+    "task2": [
+      "Normal",
+      "F1: edge cut",
+      "F2: crack",
+      "F3: surface cut"
+    ],
+    "task3": [
+      "Normal",
+      "F1-SV1",
+      "F1-SV2",
+      "F1-SV3",
+      "F2-SV1",
+      "F2-SV2",
+      "F2-SV3",
+      "F3-SV1",
+      "F3-SV2",
+      "F3-SV3"
+    ]
+  }
+}
